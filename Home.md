@@ -6,7 +6,9 @@ The plugin for MOC-UI will function as a web application that has an interface t
 * simplifying the process so that end-users can be either non-experts or experts  
 Users/Personas of the Project: We expect the users of the plugin to be users of HaaS. This means we expect our end users to be system administrators, research students from the different universities (BU, MIT, HU, NU, UMass) and groups that want to run their experiments on the physical nodes.    
 ### 2.   Scope and Features Of The Project: 
+
 The end-result of this project aspires to create a plugin that can both interface with the existing MOC-UI and utilize HaaS APIs to control resource allocation. The interface will be a very simple one. The hope is that users can use the interface to request for services, or create their own based on the architecture provided.    
+
 ### 3.   Solution Concept 
 This section provides a high-level outline of the solution.  
 Global Architectural Structure of the Project: The following diagram provides an overview of the interaction between the web app we are going to develop and the existing Haas Server.
@@ -28,10 +30,10 @@ Design Implications: The web application should allow the user to perform the fo
 * Manage nodes (add/remove them from projects)
 
 ### 4. Acceptance criteria  
-_Minimum acceptance criteria: _
+_Minimum acceptance criteria:_
 * Plugin must be accessed using an iframe in the MOC UI. 
 * Basic UI should allow the end-user to utilize basic HaaS API services to manage their projects (create project, create networks, associate nodes).  
-_Stretch: _
+_Stretch:_
 * UI should be able to authenticate users.
 ### 5.  Release Planning:  
 Release #1(Week 6):  Create a template web page that can traverse pages by pressing dummy buttons.  
