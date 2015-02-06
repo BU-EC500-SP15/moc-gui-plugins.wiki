@@ -1,10 +1,13 @@
 ## Project Proposal
 ### 1.   Vision and Goals Of The Project: 
 The plugin for MOC-UI will function as a web application that has an interface to control physical machines (HaaS), and will interact with HaaS APIs to allocate resources for the use cases. Our goals include:  
+
 * enabling an interface to request for resources with minimal wait time 
 * creating a handler for large amounts of requests 
 * simplifying the process so that end-users can be either non-experts or experts  
+
 Users/Personas of the Project: We expect the users of the plugin to be users of HaaS. This means we expect our end users to be system administrators, research students from the different universities (BU, MIT, HU, NU, UMass) and groups that want to run their experiments on the physical nodes.    
+
 ### 2.   Scope and Features Of The Project: 
 
 The end-result of this project aspires to create a plugin that can both interface with the existing MOC-UI and utilize HaaS APIs to control resource allocation. The interface will be a very simple one. The hope is that users can use the interface to request for services, or create their own based on the architecture provided.    
@@ -19,6 +22,7 @@ To accomplish our goal, the following needs to be achieved:
 * Setup a web server (including installation of software) 
 * Develop web pages that connect to the HaaS API 
 * Add an iframe to the MOC-UI that displays our web application  
+
 Design Implications: The web application should allow the user to perform the following functions: 
 * Get authenticated using existing HaaS user database 
 * View projects 
