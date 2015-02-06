@@ -23,7 +23,8 @@ To accomplish our goal, the following needs to be achieved:
 * Develop web pages that connect to the HaaS API 
 * Add an iframe to the MOC-UI that displays our web application  
 
-Design Implications: The web application should allow the user to perform the following functions: 
+_Design Implications:_ 
+* The web application should allow the user to perform the following functions: 
 * Get authenticated using existing HaaS user database 
 * View projects 
 * View action history 
