@@ -40,6 +40,7 @@ _Minimum acceptance criteria:_
 * Basic UI should allow the end-user to utilize basic HaaS API services to manage their projects (create project, create networks, associate nodes).  
 _Stretch:_
 * UI should be able to authenticate users.
+
 ### 5.  Release Planning:  
 Release #1(Week 6):  Create a template web page that can traverse pages by pressing dummy buttons.  
 Release #2(Week 8):  Integrate the create/delete project HaaS functionality to the web page.  
